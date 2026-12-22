@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /?r=home
+Allow: /?r=pricing
+Allow: /?r=faq
+Disallow: /?r=dashboard
+Disallow: /?r=login
+Disallow: /?r=register
+Disallow: /install.php

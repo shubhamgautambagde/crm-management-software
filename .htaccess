@@ -1,0 +1,5 @@
+# If document root cannot be set to public/, keep sensitive paths private.
+<FilesMatch "^(config\.php|config\.example\.php)$">
+  Require all denied
+</FilesMatch>
+RedirectMatch 403 ^/(app|database|storage|scripts|tests)(/|$)
